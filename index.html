@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pase · Gestión para restaurantes</title>
+    <meta
+      name="description"
+      content="Pase es un sistema de gestión para restaurantes: mesas y pedidos, cocina, caja y factura electrónica, en el navegador."
+    />
+    <meta property="og:title" content="Pase · Gestión para restaurantes" />
+    <meta
+      property="og:description"
+      content="Una noche de servicio, de la mesa a la factura: salón, cocina, caja y factura electrónica en un solo sistema."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="marca.svg" type="image/svg+xml" />
+    <link rel="preload" href="letras/archivo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="letras/newsreader.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <header class="cabecera">
+      <div class="ancho">
+        <a class="marca" href="./" aria-label="Pase, inicio">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 9V6a2 2 0 0 1 2-2h3" />
+            <path d="M15 4h3a2 2 0 0 1 2 2v3" />
+            <path d="M20 15v3a2 2 0 0 1-2 2h-3" />
+            <path d="M9 20H6a2 2 0 0 1-2-2v-3" />
+            <circle cx="12" cy="12" r="3.6" />
+          </svg>
+          <span>Pase</span>
+        </a>
+        <nav class="menu" aria-label="Secciones">
+          <a href="#que-hace">Qué hace</a>
+          <a href="#como-funciona">Cómo funciona</a>
+          <a href="#para-quien">Para quién</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="portada">
+        <div class="ancho portada-grilla">
+          <div>
+            <p class="antetitulo">Gestión para restaurantes</p>
+            <h1>Una noche de servicio, de la mesa a la factura.</h1>
+            <p class="bajada">
+              Pase ordena el salón, la cocina y la caja en un solo sistema. El mozo carga el
+              pedido, la cocina lo ve al instante y la caja cobra y factura ante ARCA sin pasar nada a
+              mano.
+            </p>
+            <p class="acciones">
+              <a class="boton" href="#que-hace">Ver qué hace</a>
+              <a class="boton boton-suave" href="#como-funciona">Cómo funciona</a>
+            </p>
+          </div>
+
+          <figure class="muestra" aria-label="Ejemplo de una cuenta cobrada">
+            <div class="tarjeta">
+              <div class="tarjeta-cabeza">
+                <span class="mesa">Mesa 4</span>
+                <span class="estado">Cobrada</span>
+              </div>
+              <ul class="renglones">
+                <li><span>2 × Empanada de carne</span><span>$ 5.600</span></li>
+                <li><span>1 × Milanesa napolitana</span><span>$ 14.500</span></li>
+                <li><span>1 × Flan con dulce de leche</span><span>$ 4.200</span></li>
+                <li><span>2 × Agua sin gas</span><span>$ 3.800</span></li>
+              </ul>
+              <div class="total"><span>Total</span><span>$ 28.100</span></div>
+              <div class="comprobante">
+                <span class="letra">B</span>
+                <span>
+                  <strong>Factura autorizada</strong>
+                  <small>Con CAE de ARCA y lista para imprimir</small>
+                </span>
+              </div>
+            </div>
+            <figcaption>Ejemplo con datos inventados.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="que-hace" class="seccion">
+        <div class="ancho">
+          <h2>Qué hace</h2>
+          <p class="intro">Lo que pasa en una noche de servicio, en el orden en que pasa.</p>
+          <div class="grilla">
+            <article class="punto">
+              <h3>Salón</h3>
+              <p>
+                El plano con las mesas libres y ocupadas, y quién atiende cada una. El pedido se carga con
+                la carta y los precios a la vista, en pocos toques.
+              </p>
+            </article>
+            <article class="punto">
+              <h3>Cocina</h3>
+              <p>
+                La comanda llega sola a la pantalla de la cocina. Cuando está lista se marca, y el salón
+                se entera en el momento.
+              </p>
+            </article>
+            <article class="punto">
+              <h3>Caja</h3>
+              <p>
+                La cuenta se cobra entera o en partes, en efectivo, con tarjeta, QR o transferencia. Al
+                terminar, la mesa queda libre.
+              </p>
+            </article>
+            <article class="punto">
+              <h3>Factura electrónica</h3>
+              <p>
+                Factura A, B o C autorizada directo con ARCA, a consumidor final o con CUIT. Sale en PDF,
+                con su QR, para imprimir o mandar.
+              </p>
+            </article>
+            <article class="punto">
+              <h3>Equipo y permisos</h3>
+              <p>
+                El encargado suma a su equipo. Mozos, cocina y caja entran con una clave corta en los
+                dispositivos del local, y cada uno ve sólo lo suyo.
+              </p>
+            </article>
+            <article class="punto">
+              <h3>Carta y precios</h3>
+              <p>
+                La carta, sus categorías y los precios en un solo lugar: la misma para el salón, la
+                cocina y la caja.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="como-funciona" class="seccion seccion-tarjeta">
+        <div class="ancho">
+          <h2>Cómo funciona</h2>
+          <ol class="pasos">
+            <li>
+              <span class="numero">1</span>
+              <h3>Se abre en el navegador</h3>
+              <p>
+                No hay nada que instalar ni un servidor en el local. Funciona en la compu de la caja, en
+                una tablet o en la pantalla de la cocina.
+              </p>
+            </li>
+            <li>
+              <span class="numero">2</span>
+              <h3>Cada puesto, lo suyo</h3>
+              <p>
+                El encargado vincula los dispositivos del local una sola vez. Después cada persona entra
+                con su nombre y su clave corta, y el sistema la lleva a su pantalla.
+              </p>
+            </li>
+            <li>
+              <span class="numero">3</span>
+              <h3>Todo sigue el mismo camino</h3>
+              <p>
+                Cada venta pasa por la cocina, la caja y la factura con los mismos datos. Nada se vuelve
+                a cargar.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="para-quien" class="seccion">
+        <div class="ancho dos-columnas">
+          <div>
+            <h2>Para quién</h2>
+            <p class="intro">
+              Restaurantes, bares y cafés de Argentina que quieren un sistema simple para el servicio de
+              todos los días, con la factura electrónica resuelta.
+            </p>
+          </div>
+          <div class="nota">
+            <h3>Lo que viene</h3>
+            <p>
+              Pedidos de las apps de delivery dentro del mismo sistema, con la cocina y la caja de
+              siempre.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <div class="ancho pie-grilla">
+        <span class="marca marca-chica">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 9V6a2 2 0 0 1 2-2h3" />
+            <path d="M15 4h3a2 2 0 0 1 2 2v3" />
+            <path d="M20 15v3a2 2 0 0 1-2 2h-3" />
+            <path d="M9 20H6a2 2 0 0 1-2-2v-3" />
+            <circle cx="12" cy="12" r="3.6" />
+          </svg>
+          <span>Pase</span>
+        </span>
+        <span>Gestión para restaurantes · Hecho en Argentina · 2026</span>
+      </div>
+    </footer>
+  </body>
+</html>
