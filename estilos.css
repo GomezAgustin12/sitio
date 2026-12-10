@@ -405,6 +405,41 @@ h3 {
   padding: 6px 0 6px 24px;
 }
 
+/* Páginas de texto: privacidad y eliminación de datos */
+
+.texto {
+  max-width: 760px;
+}
+
+.texto h2 {
+  margin-top: 48px;
+  font-size: 30px;
+}
+
+.texto p,
+.texto ul {
+  margin-top: 14px;
+  color: var(--tinta-suave);
+}
+
+.texto ul {
+  padding-left: 22px;
+}
+
+.texto li + li {
+  margin-top: 10px;
+}
+
+.texto strong {
+  color: var(--tinta);
+}
+
+.nota-legal {
+  border-left: 4px solid var(--verde);
+  padding-left: 20px;
+  font-size: 15px;
+}
+
 /* Pie */
 
 .pie {
@@ -412,6 +447,12 @@ h3 {
   padding: 32px 0 44px;
   font-size: 15px;
   color: var(--tinta-suave);
+}
+
+.pie-enlaces {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
 }
 
 .pie-grilla {
